@@ -1,0 +1,32 @@
+name: Günlük Market Fiyatı Güncelleme
+
+on:
+  schedule:
+    # Her gün Türkiye saatiyle 09:30'da (UTC 06:30) gerçek market fiyatlarını otomatik günceller
+    - cron: '30 6 * * *'
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  update-prices:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+      - name: Market Fiyatlarını Çek (marketfiyati.org.tr)
+        run: node scripts/update-prices.mjs
+      - name: Değişiklik Varsa Commit & Push Et
+        run: |
+          git config user.name "Ay Sonu Bot"
+          git config user.email "bot@aysonu.local"
+          git add public/data/prices.json
+          if git diff --staged --quiet; then
+            echo "Fiyat değişikliği yok."
+          else
+            git commit -m "chore(data): günlük canlı market fiyatları güncellendi"
+            git push
+          fi
