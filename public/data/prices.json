@@ -1,5 +1,5 @@
 {
-  "updatedAt": "2026-12-16T17:28:23.690Z",
+  "updatedAt": "2026-12-17T13:37:43.398Z",
   "source": "marketfiyati.org.tr & İHE 2026",
   "liveGroceryCount": 141,
   "totalCount": 232,
@@ -137,8 +137,8 @@
         "sok": {
           "price": 15,
           "label": "ŞOK",
-          "title": "Eti Çikolatalı Gofret 29 Gr",
-          "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
+          "title": "Ülker Bitter Çikolatalı Gofret 36 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101/17002361.jpg"
         },
         "hakmar": {
           "price": 17.5,
@@ -147,7 +147,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/17002361.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -205,53 +205,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/17000180.png"
         }
       },
-      "indexTime": "16.12.2026 11:47",
-      "live": true
-    },
-    {
-      "id": "ekmek",
-      "name": "Market Ekmeği (200-250 g)",
-      "sampleTitle": "Ekmek Baget Kepekli Mini 60 Gr",
-      "category": "bakliyat-gida",
-      "isGrocery": true,
-      "price": 12,
-      "cheapestMarket": "ŞOK",
-      "cheapestMarketKey": "sok",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/sok/130135.jpg",
-      "fallbackImage": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=420&h=340&q=80",
-      "marketPrices": {
-        "sok": {
-          "price": 12,
-          "label": "ŞOK",
-          "title": "Ekmek Baget Kepekli Mini 60 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/sok/130135.jpg"
-        },
-        "a101": {
-          "price": 12.5,
-          "label": "A101",
-          "title": "Ekmek 1 Adet",
-          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=420&h=340&q=80"
-        },
-        "carrefour": {
-          "price": 15,
-          "label": "CarrefourSA",
-          "title": "İHE İstanbul Halk Ekmek Fındıklı Ve Üzümlü Ekmek 50 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30053365.png"
-        },
-        "tarim_kredi": {
-          "price": 20,
-          "label": "Tarım Kredi",
-          "title": "Bagetürk Odun Ekmek 1 Adet",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/109901.png"
-        },
-        "migros": {
-          "price": 20.95,
-          "label": "Migros",
-          "title": "Sade Baget Ekmek 70 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/5051211.png"
-        }
-      },
-      "indexTime": "16.12.2026 11:41",
+      "indexTime": "17.12.2026 08:23",
       "live": true
     },
     {
@@ -285,7 +239,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30284498.png"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:23",
       "live": true
     },
     {
@@ -300,6 +254,52 @@
       "fallbackImage": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=420&h=340&q=80",
       "marketPrices": {},
       "live": false
+    },
+    {
+      "id": "ekmek",
+      "name": "Market Ekmeği (200-250 g)",
+      "sampleTitle": "Ekmek 1 Adet",
+      "category": "bakliyat-gida",
+      "isGrocery": true,
+      "price": 12.5,
+      "cheapestMarket": "A101",
+      "cheapestMarketKey": "a101",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30053365.png",
+      "fallbackImage": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=420&h=340&q=80",
+      "marketPrices": {
+        "a101": {
+          "price": 12.5,
+          "label": "A101",
+          "title": "Ekmek 1 Adet",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=420&h=340&q=80"
+        },
+        "carrefour": {
+          "price": 15,
+          "label": "CarrefourSA",
+          "title": "İHE İstanbul Halk Ekmek Fındıklı Ve Üzümlü Ekmek 50 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30053365.png"
+        },
+        "sok": {
+          "price": 17.5,
+          "label": "ŞOK",
+          "title": "Ekmek 1 Adet",
+          "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=420&h=340&q=80"
+        },
+        "tarim_kredi": {
+          "price": 20,
+          "label": "Tarım Kredi",
+          "title": "Bagetürk Odun Ekmek 1 Adet",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/109901.png"
+        },
+        "migros": {
+          "price": 20.95,
+          "label": "Migros",
+          "title": "Sade Baget Ekmek 70 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/5051211.png"
+        }
+      },
+      "indexTime": "17.12.2026 08:26",
+      "live": true
     },
     {
       "id": "ihe-normal",
@@ -371,7 +371,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/7012369.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:45",
+      "indexTime": "17.12.2026 08:20",
       "live": true
     },
     {
@@ -429,7 +429,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30098858.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:25",
       "live": true
     },
     {
@@ -451,7 +451,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
         },
         "carrefour": {
-          "price": 15.95,
+          "price": 17.5,
           "label": "CarrefourSA",
           "title": "Ülker Çizi BigBang Taco Aromalı Mısır Kraker 50 Gr",
           "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
@@ -487,7 +487,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30284827.png"
         }
       },
-      "indexTime": "16.12.2026 11:41",
+      "indexTime": "17.12.2026 08:18",
       "live": true
     },
     {
@@ -514,6 +514,12 @@
           "title": "Ülker Metro Büyük Boy Çikolata Kaplı Bar 50.4 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1031611.png"
         },
+        "sok": {
+          "price": 16.95,
+          "label": "ŞOK",
+          "title": "Ülker Metro Sütlü Çikolata Kaplamalı Karamel Nugalı Bar 36 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30081176.png"
+        },
         "a101": {
           "price": 17,
           "label": "A101",
@@ -532,12 +538,6 @@
           "title": "Ülker Metro Sütlü Çikolata Kaplamalı Karamel Nugalı Bar 36 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30081176.png"
         },
-        "sok": {
-          "price": 19.95,
-          "label": "ŞOK",
-          "title": "Ülker Metro Sütlü Çikolata Kaplamalı Karamel Nugalı Bar 36 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30081176.png"
-        },
         "migros": {
           "price": 20.9,
           "label": "Migros",
@@ -545,7 +545,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30081176.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:25",
       "live": true
     },
     {
@@ -603,7 +603,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30065993.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:48",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -661,7 +661,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:25",
       "live": true
     },
     {
@@ -701,6 +701,12 @@
           "title": "Ülker Çikolatalı Gofret Maxi 47 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/17003581.jpg"
         },
+        "sok": {
+          "price": 17.5,
+          "label": "ŞOK",
+          "title": "Ülker Çikolatalı Gofret 36 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101/17002360.jpg"
+        },
         "hakmar": {
           "price": 17.5,
           "label": "Hakmar",
@@ -726,7 +732,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/17002360.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -784,7 +790,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30467306.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -842,7 +848,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/702204.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -900,7 +906,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/17000752.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -928,7 +934,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
         },
         "carrefour": {
-          "price": 20,
+          "price": 20.95,
           "label": "CarrefourSA",
           "title": "Eti Gong Sütlü Kakao Kaplamalı 30 Gr",
           "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
@@ -958,7 +964,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/17001826.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -1010,7 +1016,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30097665.png"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:22",
       "live": true
     },
     {
@@ -1050,7 +1056,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1547592166-23ac45744acd?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:41",
+      "indexTime": "17.12.2026 08:17",
       "live": true
     },
     {
@@ -1122,7 +1128,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/31170107.png"
         }
       },
-      "indexTime": "16.12.2026 11:45",
+      "indexTime": "17.12.2026 08:21",
       "live": true
     },
     {
@@ -1134,7 +1140,7 @@
       "price": 23,
       "cheapestMarket": "Migros",
       "cheapestMarketKey": "migros",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30083099.png",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30085237.png",
       "fallbackImage": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80",
       "marketPrices": {
         "migros": {
@@ -1180,7 +1186,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/17001723.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -1238,7 +1244,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/7010708.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:45",
+      "indexTime": "17.12.2026 08:21",
       "live": true
     },
     {
@@ -1290,7 +1296,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/17002590.png"
         }
       },
-      "indexTime": "16.12.2026 11:48",
+      "indexTime": "17.12.2026 08:25",
       "live": true
     },
     {
@@ -1329,20 +1335,78 @@
           "title": "Ülker Çokoprens 10 Adet 300 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30053732.png"
         },
+        "sok": {
+          "price": 65,
+          "label": "ŞOK",
+          "title": "Ülker Çokoprens 10 Adet 300 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30053732.png"
+        },
         "hakmar": {
           "price": 79,
           "label": "Hakmar",
           "title": "Ülker Çokoprens 10 Adet 300 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30053732.png"
-        },
-        "sok": {
-          "price": 79.95,
-          "label": "ŞOK",
-          "title": "Ülker Çokoprens 10 Adet 300 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30053732.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:27",
+      "live": true
+    },
+    {
+      "id": "mandalina",
+      "name": "Mandalina (1 kg)",
+      "sampleTitle": "Mandalina 1 Kg",
+      "category": "meyve-sebze",
+      "isGrocery": true,
+      "price": 25.9,
+      "cheapestMarket": "A101",
+      "cheapestMarketKey": "a101",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000820.png",
+      "fallbackImage": "https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=420&h=340&q=80",
+      "marketPrices": {
+        "a101": {
+          "price": 25.9,
+          "label": "A101",
+          "title": "Mandalina 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000820.png"
+        },
+        "sok": {
+          "price": 34.9,
+          "label": "ŞOK",
+          "title": "Mandalina 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000820.png"
+        },
+        "tarim_kredi": {
+          "price": 34.9,
+          "label": "Tarım Kredi",
+          "title": "Mandalina 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000820.png"
+        },
+        "bim": {
+          "price": 35,
+          "label": "BİM",
+          "title": "Mandalina 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000820.png"
+        },
+        "hakmar": {
+          "price": 39.95,
+          "label": "Hakmar",
+          "title": "Yeşil Mandalina 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1003470.png"
+        },
+        "migros": {
+          "price": 39.95,
+          "label": "Migros",
+          "title": "Naturel Mandalina 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/27287012.jpg"
+        },
+        "carrefour": {
+          "price": 49.95,
+          "label": "CarrefourSA",
+          "title": "İzmir Satsuma Mandalina 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/bim/1001089.jpg"
+        }
+      },
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -1354,7 +1418,7 @@
       "price": 26.5,
       "cheapestMarket": "BİM",
       "cheapestMarketKey": "bim",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/a101/23001519.jpg",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30238633.png",
       "fallbackImage": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80",
       "marketPrices": {
         "bim": {
@@ -1400,7 +1464,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/31030142.png"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:23",
       "live": true
     },
     {
@@ -1434,7 +1498,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/28000019.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -1479,20 +1543,20 @@
           "title": "Yurda Paket Margarin 250 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmar/1033843.jpg"
         },
-        "carrefour": {
-          "price": 38.95,
-          "label": "CarrefourSA",
-          "title": "Sana Sütlüm Paket Margarin 250 Gr",
-          "imageUrl": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=420&h=340&q=80"
-        },
         "migros": {
-          "price": 53.2,
+          "price": 45.5,
           "label": "Migros",
-          "title": "Sana Hamur İşi Paket Margarin 250 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30093007.png"
+          "title": "Sana Paket Margarin 250 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101/19000003.jpg"
+        },
+        "carrefour": {
+          "price": 48.95,
+          "label": "CarrefourSA",
+          "title": "Ülker Bizim Paket Margarin 250 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101/19000035.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -1546,6 +1610,64 @@
         }
       },
       "indexTime": "07.12.2026 09:41",
+      "live": true
+    },
+    {
+      "id": "limon",
+      "name": "Limon (1 kg)",
+      "sampleTitle": "Limon 1 Kg",
+      "category": "meyve-sebze",
+      "isGrocery": true,
+      "price": 29.5,
+      "cheapestMarket": "A101",
+      "cheapestMarketKey": "a101",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000800.png",
+      "fallbackImage": "https://images.unsplash.com/photo-1590502593747-42a996133562?auto=format&fit=crop&w=420&h=340&q=80",
+      "marketPrices": {
+        "a101": {
+          "price": 29.5,
+          "label": "A101",
+          "title": "Limon 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000800.png"
+        },
+        "tarim_kredi": {
+          "price": 34.9,
+          "label": "Tarım Kredi",
+          "title": "Limon 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000800.png"
+        },
+        "bim": {
+          "price": 39,
+          "label": "BİM",
+          "title": "Limon 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000800.png"
+        },
+        "sok": {
+          "price": 39,
+          "label": "ŞOK",
+          "title": "Limon 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000800.png"
+        },
+        "carrefour": {
+          "price": 39.95,
+          "label": "CarrefourSA",
+          "title": "Limon File 1 Kg",
+          "imageUrl": "https://images.unsplash.com/photo-1590502593747-42a996133562?auto=format&fit=crop&w=420&h=340&q=80"
+        },
+        "migros": {
+          "price": 39.95,
+          "label": "Migros",
+          "title": "Limon File Ekonomik 1 Kg",
+          "imageUrl": "https://images.unsplash.com/photo-1590502593747-42a996133562?auto=format&fit=crop&w=420&h=340&q=80"
+        },
+        "hakmar": {
+          "price": 39.95,
+          "label": "Hakmar",
+          "title": "Limon Taze 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1000842.png"
+        }
+      },
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -1603,7 +1725,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30121173.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -1637,7 +1759,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:23",
       "live": true
     },
     {
@@ -1659,7 +1781,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/28260004.png"
         }
       },
-      "indexTime": "16.12.2026 11:51",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -1687,7 +1809,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30134004.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:23",
       "live": true
     },
     {
@@ -1745,7 +1867,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/1071014.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -1772,6 +1894,12 @@
           "title": "Nevbağ Üzüm Sirkesi 750 Ml",
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmar/1008781.jpg"
         },
+        "sok": {
+          "price": 31,
+          "label": "ŞOK",
+          "title": "Bizim Vatan Üzüm Sirkesi 750 Ml",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/60316.png"
+        },
         "a101": {
           "price": 31,
           "label": "A101",
@@ -1790,12 +1918,6 @@
           "title": "Fıçı Üzüm Sirkesi 750 Ml",
           "imageUrl": "https://cdn.marketfiyati.org.tr/bim/801630.jpg"
         },
-        "sok": {
-          "price": 31,
-          "label": "ŞOK",
-          "title": "Bizim Vatan Üzüm Sirkesi 750 Ml",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/60316.png"
-        },
         "migros": {
           "price": 31.95,
           "label": "Migros",
@@ -1803,7 +1925,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/6030026.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -1845,8 +1967,8 @@
         "carrefour": {
           "price": 50,
           "label": "CarrefourSA",
-          "title": "Lipton Ice Tea Raspberry 1 Lt",
-          "imageUrl": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=420&h=340&q=80"
+          "title": "Lipton Ice Tea Limon Aromalı 1.5 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/0.jpg"
         },
         "tarim_kredi": {
           "price": 69.9,
@@ -1855,7 +1977,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1576092768241-dec231879fc3?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -1913,7 +2035,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/bim/1713518.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -1965,7 +2087,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/27000201.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:25",
       "live": true
     },
     {
@@ -2006,32 +2128,32 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/101314.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:51",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
       "id": "kola",
       "name": "Kola (1 L)",
-      "sampleTitle": "Le'Cola Kola 1 Lt",
+      "sampleTitle": "Sarıyer Kola 1 Lt",
       "category": "icecek-atistirmalik",
       "isGrocery": true,
       "price": 32.5,
-      "cheapestMarket": "BİM",
-      "cheapestMarketKey": "bim",
-      "imageUrl": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=420&h=340&q=80",
+      "cheapestMarket": "Tarım Kredi",
+      "cheapestMarketKey": "tarim_kredi",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/122032.png",
       "fallbackImage": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=420&h=340&q=80",
       "marketPrices": {
-        "bim": {
-          "price": 32.5,
-          "label": "BİM",
-          "title": "Le'Cola Kola 1 Lt",
-          "imageUrl": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=420&h=340&q=80"
-        },
         "tarim_kredi": {
           "price": 32.5,
           "label": "Tarım Kredi",
           "title": "Sarıyer Kola 1 Lt",
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/122032.png"
+        },
+        "bim": {
+          "price": 32.5,
+          "label": "BİM",
+          "title": "Le'Cola Kola 1 Lt",
+          "imageUrl": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=420&h=340&q=80"
         },
         "a101": {
           "price": 33.5,
@@ -2052,7 +2174,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/13003333.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -2092,7 +2214,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/28420000.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -2146,11 +2268,11 @@
         "carrefour": {
           "price": 60,
           "label": "CarrefourSA",
-          "title": "Doritos Taco Parti Boy 185 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/137805.jpg"
+          "title": "Doritos Storm Flamin Hot 125 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30500119.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:45",
+      "indexTime": "17.12.2026 08:21",
       "live": true
     },
     {
@@ -2171,17 +2293,17 @@
           "title": "Saloon Sıvı Sabun 500 Ml",
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1004098.png"
         },
+        "migros": {
+          "price": 69.95,
+          "label": "Migros",
+          "title": "Migros Green & Cool Sıvı Sabun 500 Ml",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/29780029.jpg"
+        },
         "carrefour": {
           "price": 70,
           "label": "CarrefourSA",
           "title": "Savon De Royal Pur Siyah Sıvı Sabun 500 Ml",
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30346528.png"
-        },
-        "migros": {
-          "price": 79.95,
-          "label": "Migros",
-          "title": "Hacı Şakir Lavanta Sıvı Sabun 500 Ml",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/29010029.jpg"
         },
         "a101": {
           "price": 95,
@@ -2190,7 +2312,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -2224,10 +2346,10 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/1000829.png"
         },
         "a101": {
-          "price": 39.5,
+          "price": 35.9,
           "label": "A101",
-          "title": "Sıkmalık Portakal File 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000818.png"
+          "title": "Portakal 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000816.png"
         },
         "hakmar": {
           "price": 39.95,
@@ -2248,123 +2370,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000816.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
-      "live": true
-    },
-    {
-      "id": "mandalina",
-      "name": "Mandalina (1 kg)",
-      "sampleTitle": "Mandalina 1 Kg",
-      "category": "meyve-sebze",
-      "isGrocery": true,
-      "price": 34.9,
-      "cheapestMarket": "ŞOK",
-      "cheapestMarketKey": "sok",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000820.png",
-      "fallbackImage": "https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=420&h=340&q=80",
-      "marketPrices": {
-        "sok": {
-          "price": 34.9,
-          "label": "ŞOK",
-          "title": "Mandalina 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000820.png"
-        },
-        "tarim_kredi": {
-          "price": 34.9,
-          "label": "Tarım Kredi",
-          "title": "Mandalina 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000820.png"
-        },
-        "bim": {
-          "price": 35,
-          "label": "BİM",
-          "title": "Mandalina 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000820.png"
-        },
-        "a101": {
-          "price": 35.9,
-          "label": "A101",
-          "title": "Mandalina 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000820.png"
-        },
-        "hakmar": {
-          "price": 39.95,
-          "label": "Hakmar",
-          "title": "Yeşil Mandalina 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1003470.png"
-        },
-        "migros": {
-          "price": 39.95,
-          "label": "Migros",
-          "title": "Naturel Mandalina 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/27287012.jpg"
-        },
-        "carrefour": {
-          "price": 49.95,
-          "label": "CarrefourSA",
-          "title": "İzmir Satsuma Mandalina 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/bim/1001089.jpg"
-        }
-      },
-      "indexTime": "16.12.2026 11:50",
-      "live": true
-    },
-    {
-      "id": "limon",
-      "name": "Limon (1 kg)",
-      "sampleTitle": "Limon 1 Kg",
-      "category": "meyve-sebze",
-      "isGrocery": true,
-      "price": 34.9,
-      "cheapestMarket": "Tarım Kredi",
-      "cheapestMarketKey": "tarim_kredi",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000800.png",
-      "fallbackImage": "https://images.unsplash.com/photo-1590502593747-42a996133562?auto=format&fit=crop&w=420&h=340&q=80",
-      "marketPrices": {
-        "tarim_kredi": {
-          "price": 34.9,
-          "label": "Tarım Kredi",
-          "title": "Limon 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000800.png"
-        },
-        "a101": {
-          "price": 35.9,
-          "label": "A101",
-          "title": "Limon 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000800.png"
-        },
-        "bim": {
-          "price": 39,
-          "label": "BİM",
-          "title": "Limon 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000800.png"
-        },
-        "sok": {
-          "price": 39,
-          "label": "ŞOK",
-          "title": "Limon 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000800.png"
-        },
-        "carrefour": {
-          "price": 39.95,
-          "label": "CarrefourSA",
-          "title": "Limon File 1 Kg",
-          "imageUrl": "https://images.unsplash.com/photo-1590502593747-42a996133562?auto=format&fit=crop&w=420&h=340&q=80"
-        },
-        "migros": {
-          "price": 39.95,
-          "label": "Migros",
-          "title": "Limon File Ekonomik 1 Kg",
-          "imageUrl": "https://images.unsplash.com/photo-1590502593747-42a996133562?auto=format&fit=crop&w=420&h=340&q=80"
-        },
-        "hakmar": {
-          "price": 39.95,
-          "label": "Hakmar",
-          "title": "Limon Taze 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1000842.png"
-        }
-      },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -2398,6 +2404,12 @@
           "title": "Çokça Tatlı Ketçap 250 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/18002053.png"
         },
+        "carrefour": {
+          "price": 50.37,
+          "label": "CarrefourSA",
+          "title": "Tat Ketçap 250 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30098492.png"
+        },
         "sok": {
           "price": 55,
           "label": "ŞOK",
@@ -2409,12 +2421,6 @@
           "label": "Hakmar",
           "title": "Riksos Ketçap 730 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1004024.png"
-        },
-        "carrefour": {
-          "price": 70,
-          "label": "CarrefourSA",
-          "title": "Tat Ketçap Pickle 390 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/16290043.jpg"
         },
         "bim": {
           "price": 75,
@@ -2435,7 +2441,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/18001912.png"
         }
       },
-      "indexTime": "16.12.2026 11:44",
+      "indexTime": "17.12.2026 08:21",
       "live": true
     },
     {
@@ -2468,20 +2474,20 @@
           "title": "Kinder Bueno 43 Gr",
           "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
         },
+        "carrefour": {
+          "price": 37.95,
+          "label": "CarrefourSA",
+          "title": "Kinder Bueno 43 Gr",
+          "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
+        },
         "sok": {
           "price": 39.9,
           "label": "ŞOK",
           "title": "Kinder Bueno 43 Gr",
           "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
-        },
-        "carrefour": {
-          "price": 40,
-          "label": "CarrefourSA",
-          "title": "Kinder Bueno 43 Gr",
-          "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:44",
+      "indexTime": "17.12.2026 08:21",
       "live": true
     },
     {
@@ -2528,7 +2534,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30388515.png"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -2550,10 +2556,10 @@
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         },
         "carrefour": {
-          "price": 39.95,
+          "price": 40,
           "label": "CarrefourSA",
-          "title": "Macromax Extra Güçlü Çöp Torbası Orta Boy 15 Adet",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/31205418.jpg"
+          "title": "Parex Güçlü Çöp Torbası Orta Boy 15 Adet",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30057222.jpg"
         },
         "bim": {
           "price": 57.5,
@@ -2568,7 +2574,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/31205418.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -2598,8 +2604,8 @@
         "sok": {
           "price": 37.5,
           "label": "ŞOK",
-          "title": "Namet Hindi Füme 7/24 60 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30234895.png"
+          "title": "Aytaç Şipşak Hindi Füme 60 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/79271.png"
         },
         "tarim_kredi": {
           "price": 37.5,
@@ -2626,7 +2632,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30234895.png"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:22",
       "live": true
     },
     {
@@ -2659,17 +2665,17 @@
           "title": "Granny Smith Elma 1 Kg",
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30134097.jpg"
         },
+        "a101": {
+          "price": 59.5,
+          "label": "A101",
+          "title": "Golden Elma 1 Kg",
+          "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=420&h=340&q=80"
+        },
         "migros": {
           "price": 69,
           "label": "Migros",
           "title": "Starking Elma 1 Kg",
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000805.png"
-        },
-        "a101": {
-          "price": 69.5,
-          "label": "A101",
-          "title": "Golden Elma 1 Kg",
-          "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=420&h=340&q=80"
         },
         "sok": {
           "price": 69.9,
@@ -2684,7 +2690,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1560806887-1e4cd0b6cbd6?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -2705,12 +2711,6 @@
           "title": "Ülker Halley Çikolatalı Sandviç Bisküvi 66 Gr",
           "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
         },
-        "sok": {
-          "price": 40,
-          "label": "ŞOK",
-          "title": "Ülker Halley Mini Granüllü 88 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/sok/173037.jpg"
-        },
         "carrefour": {
           "price": 40.95,
           "label": "CarrefourSA",
@@ -2729,20 +2729,26 @@
           "title": "Ülker Halley Mini Granüllü 88 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/sok/173037.jpg"
         },
-        "a101": {
-          "price": 49.5,
-          "label": "A101",
-          "title": "Ülker Halley Mini Çikolata Kaplamalı Bisküvi 10x10.3 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/17002806.png"
+        "sok": {
+          "price": 59.95,
+          "label": "ŞOK",
+          "title": "Ülker Halley Karadut Marmelatlı 236 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/79684.png"
         },
         "bim": {
           "price": 67.5,
           "label": "BİM",
           "title": "Ülker Halley Elma Tarçınlı Sütlü Çikolatalı Bisküvi 236 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/bim/1714305.jpg"
+        },
+        "a101": {
+          "price": 75,
+          "label": "A101",
+          "title": "Ülker Halley Portakallı Çikolata Dolgulu Bisküvi 236 Gr",
+          "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -2800,7 +2806,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/104958.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -2858,7 +2864,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30260925.png"
         }
       },
-      "indexTime": "16.12.2026 11:41",
+      "indexTime": "17.12.2026 08:18",
       "live": true
     },
     {
@@ -2917,13 +2923,13 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/108630.png"
         },
         "carrefour": {
-          "price": 69.95,
+          "price": 84.95,
           "label": "CarrefourSA",
           "title": "Porçöz Cam Temizleyici Sprey 500 Ml",
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30449303.png"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -2965,8 +2971,8 @@
         "carrefour": {
           "price": 65,
           "label": "CarrefourSA",
-          "title": "Hisar Türk Kahvesi 100 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/3211954.jpg"
+          "title": "Carrefour Türk Kahvesi 100 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30207270.png"
         },
         "sok": {
           "price": 69.5,
@@ -2981,7 +2987,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1028689.png"
         }
       },
-      "indexTime": "16.12.2026 11:45",
+      "indexTime": "17.12.2026 08:21",
       "live": true
     },
     {
@@ -3027,53 +3033,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:43",
-      "live": true
-    },
-    {
-      "id": "fanta-1l",
-      "name": "Fanta Portakal (1 L)",
-      "sampleTitle": "Fanta Portakal 500 Ml",
-      "category": "icecek-atistirmalik",
-      "isGrocery": true,
-      "price": 44,
-      "cheapestMarket": "CarrefourSA",
-      "cheapestMarketKey": "carrefour",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/a101/13000254.jpg",
-      "fallbackImage": "https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=420&h=340&q=80",
-      "marketPrices": {
-        "carrefour": {
-          "price": 44,
-          "label": "CarrefourSA",
-          "title": "Fanta Portakal 500 Ml",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101/13000254.jpg"
-        },
-        "a101": {
-          "price": 50,
-          "label": "A101",
-          "title": "Fanta Portakal Aromalı Gazlı İçecek 1.25 Lt",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101/13001032.jpg"
-        },
-        "migros": {
-          "price": 54,
-          "label": "Migros",
-          "title": "Fanta Portakal Kutu 250 Ml",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/8011004.png"
-        },
-        "sok": {
-          "price": 70,
-          "label": "ŞOK",
-          "title": "Fanta Portakal Pet 1 Lt",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/108231.png"
-        },
-        "hakmar": {
-          "price": 70,
-          "label": "Hakmar",
-          "title": "Fanta Portakal Pet 1 Lt",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/108231.png"
-        }
-      },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:20",
       "live": true
     },
     {
@@ -3125,7 +3085,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/1060021.png"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:22",
       "live": true
     },
     {
@@ -3170,20 +3130,20 @@
           "title": "Difaş Misvak Özlü Diş Fırçası 1 Adet",
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         },
+        "carrefour": {
+          "price": 87.95,
+          "label": "CarrefourSA",
+          "title": "Signal Ergonomik Diş Fırçası 2 Adet",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/111900.jpg"
+        },
         "bim": {
           "price": 99,
           "label": "BİM",
           "title": "Colgate Max White Fresh Diş Fırçası 1 Adet",
           "imageUrl": "https://cdn.marketfiyati.org.tr/bimages/1402226.jpeg"
-        },
-        "carrefour": {
-          "price": 139.95,
-          "label": "CarrefourSA",
-          "title": "Colgate Zigzag Charcoal Diş Fırçası 1 Adet",
-          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:41",
+      "indexTime": "17.12.2026 08:18",
       "live": true
     },
     {
@@ -3195,7 +3155,7 @@
       "price": 45,
       "cheapestMarket": "BİM",
       "cheapestMarketKey": "bim",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30207310.png",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/103932.jpg",
       "fallbackImage": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80",
       "marketPrices": {
         "bim": {
@@ -3203,12 +3163,6 @@
           "label": "BİM",
           "title": "Desto Nektarin & Sakura Sıvı Bulaşık Deterjanı 750 Ml",
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
-        },
-        "carrefour": {
-          "price": 52.95,
-          "label": "CarrefourSA",
-          "title": "Carrefour Elma Kokulu Bulaşık Deterjanı 750 Ml",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30207310.png"
         },
         "a101": {
           "price": 59,
@@ -3234,6 +3188,12 @@
           "title": "Migros Limon Sıvı Bulaşık Deterjanı 750 Ml",
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/30619696.jpg"
         },
+        "carrefour": {
+          "price": 69.95,
+          "label": "CarrefourSA",
+          "title": "Tursil Limonlu Sıvı Bulaşık Deterjanı 750 Ml",
+          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
+        },
         "sok": {
           "price": 78.5,
           "label": "ŞOK",
@@ -3241,7 +3201,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/84213.png"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -3310,7 +3270,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/20000766.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:45",
+      "indexTime": "17.12.2026 08:22",
       "live": true
     },
     {
@@ -3368,7 +3328,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30023663.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -3395,6 +3355,12 @@
           "title": "Colorado Mayonez 500 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/18003181.jpg"
         },
+        "carrefour": {
+          "price": 74.97,
+          "label": "CarrefourSA",
+          "title": "Tat Lemon & Pepper Mayonez 210 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30489155.jpg"
+        },
         "sok": {
           "price": 89,
           "label": "ŞOK",
@@ -3406,15 +3372,9 @@
           "label": "Migros",
           "title": "Calvé Trüflü Mayonez 235 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/18002960.jpg"
-        },
-        "carrefour": {
-          "price": 124.95,
-          "label": "CarrefourSA",
-          "title": "Tat Lemon & Pepper Mayonez 210 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30489155.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:23",
       "live": true
     },
     {
@@ -3441,12 +3401,6 @@
           "title": "Aks Yüzey Temizleyici 1.5 Lt",
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         },
-        "tarim_kredi": {
-          "price": 64,
-          "label": "Tarım Kredi",
-          "title": "Elit Yüzey Temizleyici Lavanta 1.5 Lt",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/112063.png"
-        },
         "migros": {
           "price": 66.95,
           "label": "Migros",
@@ -3472,7 +3426,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/71184.png"
         }
       },
-      "indexTime": "16.12.2026 11:44",
+      "indexTime": "17.12.2026 08:22",
       "live": true
     },
     {
@@ -3518,7 +3472,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1563565375-f3fdfdbefa83?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:44",
+      "indexTime": "17.12.2026 08:20",
       "live": true
     },
     {
@@ -3546,7 +3500,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1540148426945-6cf22a6b2383?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:45",
+      "indexTime": "17.12.2026 08:21",
       "live": true
     },
     {
@@ -3567,17 +3521,17 @@
           "title": "Sultan Gold Domates Salçası 830 Gr",
           "imageUrl": "https://images.unsplash.com/photo-1546094096-0df4bcaaa337?auto=format&fit=crop&w=420&h=340&q=80"
         },
-        "hakmar": {
-          "price": 67.5,
-          "label": "Hakmar",
-          "title": "Yurda Domates Salçası 830 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1017081.png"
-        },
         "sok": {
           "price": 67.5,
           "label": "ŞOK",
           "title": "Bizim Vatan Domates Salçası 830 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/46528.png"
+        },
+        "hakmar": {
+          "price": 67.5,
+          "label": "Hakmar",
+          "title": "Yurda Domates Salçası 830 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1017081.png"
         },
         "migros": {
           "price": 68.95,
@@ -3591,20 +3545,20 @@
           "title": "Tat Domates Salçası 830 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30099427.jpg"
         },
+        "carrefour": {
+          "price": 69.95,
+          "label": "CarrefourSA",
+          "title": "Tamek Domates Salçası 830 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/1708207.png"
+        },
         "tarim_kredi": {
           "price": 74.9,
           "label": "Tarım Kredi",
           "title": "Tarım Kredi Anadolu Domates Salçası 830 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/109266.png"
-        },
-        "carrefour": {
-          "price": 75,
-          "label": "CarrefourSA",
-          "title": "Tat Domates Salçası 830 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30099427.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -3626,10 +3580,10 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/13000030.png"
         },
         "carrefour": {
-          "price": 54.9,
+          "price": 49.95,
           "label": "CarrefourSA",
-          "title": "Saka Doğal Maden Suyu 6x200 Ml",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30420916.png"
+          "title": "Sırma Doğal Maden Suyu 6x200 Ml",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/8040900.jpg"
         },
         "bim": {
           "price": 55,
@@ -3662,65 +3616,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/8040711.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
-      "live": true
-    },
-    {
-      "id": "tiras-bicagi",
-      "name": "Tıraş Bıçağı (Paket)",
-      "sampleTitle": "Gillette Blue 3 Tekli Tıraş Bıçağı 1 Adet",
-      "category": "temizlik-bakim",
-      "isGrocery": true,
-      "price": 49.9,
-      "cheapestMarket": "Hakmar",
-      "cheapestMarketKey": "hakmar",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/images/1016746.png",
-      "fallbackImage": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80",
-      "marketPrices": {
-        "hakmar": {
-          "price": 49.9,
-          "label": "Hakmar",
-          "title": "Gillette Blue 3 Tekli Tıraş Bıçağı 1 Adet",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/images/1016746.png"
-        },
-        "a101": {
-          "price": 63,
-          "label": "A101",
-          "title": "Mentor Banyo Tıraş Bıçağı 6 Adet",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/24002225.png"
-        },
-        "sok": {
-          "price": 63,
-          "label": "ŞOK",
-          "title": "Adam Tıraş Bıçağı Tek Bıçaklı 6 Adet",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/78903.png"
-        },
-        "tarim_kredi": {
-          "price": 64.9,
-          "label": "Tarım Kredi",
-          "title": "Dorco Everjoy Simple 2 Tıraş Bıçağı Poşet 5 Adet",
-          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
-        },
-        "carrefour": {
-          "price": 89.57,
-          "label": "CarrefourSA",
-          "title": "Gillette Permatik Banyo Tıraş Bıçağı 5 Adet",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30099229.png"
-        },
-        "bim": {
-          "price": 110,
-          "label": "BİM",
-          "title": "Man's 2 Bıçaklı Tıraş Bıçağı 10 Adet",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/bimages/1400975.jpg"
-        },
-        "migros": {
-          "price": 149.95,
-          "label": "Migros",
-          "title": "Derby Samurai Klasik 3 Tıraş Bıçağı Poşet 10 Adet",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/sok/34140906.jpg"
-        }
-      },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -3744,8 +3640,8 @@
         "bim": {
           "price": 52.5,
           "label": "BİM",
-          "title": "Nar Toz Şeker 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30094500.png"
+          "title": "Safi Beyaz Toz Şeker 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/402177.png"
         },
         "migros": {
           "price": 54.95,
@@ -3760,7 +3656,59 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30094500.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:27",
+      "live": true
+    },
+    {
+      "id": "fanta-1l",
+      "name": "Fanta Portakal (1 L)",
+      "sampleTitle": "Fanta Portakal Aromalı Gazlı İçecek 1.25 Lt",
+      "category": "icecek-atistirmalik",
+      "isGrocery": true,
+      "price": 50,
+      "cheapestMarket": "A101",
+      "cheapestMarketKey": "a101",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/a101/13001032.jpg",
+      "fallbackImage": "https://images.unsplash.com/photo-1547514701-42782101795e?auto=format&fit=crop&w=420&h=340&q=80",
+      "marketPrices": {
+        "a101": {
+          "price": 50,
+          "label": "A101",
+          "title": "Fanta Portakal Aromalı Gazlı İçecek 1.25 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101/13001032.jpg"
+        },
+        "carrefour": {
+          "price": 53.95,
+          "label": "CarrefourSA",
+          "title": "Fanta Portakal Kutu 250 Ml",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/8011004.png"
+        },
+        "migros": {
+          "price": 54,
+          "label": "Migros",
+          "title": "Fanta Portakal Kutu 250 Ml",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/8011004.png"
+        },
+        "sok": {
+          "price": 70,
+          "label": "ŞOK",
+          "title": "Fanta Portakal Pet 1 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/108231.png"
+        },
+        "hakmar": {
+          "price": 70,
+          "label": "Hakmar",
+          "title": "Fanta Portakal Pet 1 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/108231.png"
+        },
+        "tarim_kredi": {
+          "price": 75,
+          "label": "Tarım Kredi",
+          "title": "Golf Fantasia Ring Vanilya Karamel Dondurma 130 Ml",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30506680.jpg"
+        }
+      },
+      "indexTime": "17.12.2026 08:21",
       "live": true
     },
     {
@@ -3818,7 +3766,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/8110030.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:25",
       "live": true
     },
     {
@@ -3876,7 +3824,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/9030081.png"
         }
       },
-      "indexTime": "16.12.2026 11:51",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -3934,7 +3882,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/34117348.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:40",
+      "indexTime": "17.12.2026 08:18",
       "live": true
     },
     {
@@ -3974,7 +3922,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/46051410.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:40",
+      "indexTime": "17.12.2026 08:18",
       "live": true
     },
     {
@@ -4008,7 +3956,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30096930.png"
         }
       },
-      "indexTime": "16.12.2026 11:51",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -4066,7 +4014,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1509440159596-0249088772ff?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:22",
       "live": true
     },
     {
@@ -4124,7 +4072,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/107003.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -4158,7 +4106,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/32100234.jpg"
         },
         "carrefour": {
-          "price": 62.48,
+          "price": 124.95,
           "label": "CarrefourSA",
           "title": "Kotex Active Uzun Hijyenik Ped 7 Adet",
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/31110055.jpg"
@@ -4170,7 +4118,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/images/1022878.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:23",
       "live": true
     },
     {
@@ -4228,7 +4176,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/7050426.png"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -4274,7 +4222,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/22001968.jpg"
         },
         "migros": {
-          "price": 79.95,
+          "price": 95.95,
           "label": "Migros",
           "title": "Ace Klasik Çamaşır Suyu 1 Lt",
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/22002636.png"
@@ -4286,7 +4234,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/30560510.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -4347,7 +4295,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/69061.png"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -4427,7 +4375,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1518977676601-b53f82aba655?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -4500,7 +4448,105 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1025094.png"
         }
       },
-      "indexTime": "16.12.2026 11:44",
+      "indexTime": "17.12.2026 08:21",
+      "live": true
+    },
+    {
+      "id": "cocacola-1l",
+      "name": "Coca-Cola (1 L)",
+      "sampleTitle": "Coca-Cola Zero Sugar Pet 1 Lt",
+      "category": "icecek-atistirmalik",
+      "isGrocery": true,
+      "price": 63,
+      "cheapestMarket": "CarrefourSA",
+      "cheapestMarketKey": "carrefour",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30013800.png",
+      "fallbackImage": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=420&h=340&q=80",
+      "marketPrices": {
+        "carrefour": {
+          "price": 63,
+          "label": "CarrefourSA",
+          "title": "Coca-Cola Zero Sugar Pet 1 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30013800.png"
+        },
+        "sok": {
+          "price": 70,
+          "label": "ŞOK",
+          "title": "Coca-Cola Zero Sugar Pet 1 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30013800.png"
+        },
+        "migros": {
+          "price": 71,
+          "label": "Migros",
+          "title": "Coca-Cola Zero Sugar Pet 1 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30013800.png"
+        },
+        "a101": {
+          "price": 85,
+          "label": "A101",
+          "title": "Coca-Cola Kola 1.75 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101/13001076.jpg"
+        }
+      },
+      "indexTime": "17.12.2026 08:25",
+      "live": true
+    },
+    {
+      "id": "tiras-bicagi",
+      "name": "Tıraş Bıçağı (Paket)",
+      "sampleTitle": "Mentor Banyo Tıraş Bıçağı 6 Adet",
+      "category": "temizlik-bakim",
+      "isGrocery": true,
+      "price": 63,
+      "cheapestMarket": "A101",
+      "cheapestMarketKey": "a101",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/24002225.png",
+      "fallbackImage": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80",
+      "marketPrices": {
+        "a101": {
+          "price": 63,
+          "label": "A101",
+          "title": "Mentor Banyo Tıraş Bıçağı 6 Adet",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/24002225.png"
+        },
+        "hakmar": {
+          "price": 63,
+          "label": "Hakmar",
+          "title": "Tekmatik Banyo Tıraş Bıçağı 6 Adet",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/images/1017123.jpg"
+        },
+        "sok": {
+          "price": 63,
+          "label": "ŞOK",
+          "title": "Adam Tıraş Bıçağı Tek Bıçaklı 6 Adet",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/78903.png"
+        },
+        "tarim_kredi": {
+          "price": 64.9,
+          "label": "Tarım Kredi",
+          "title": "Dorco Everjoy Simple 2 Tıraş Bıçağı Poşet 5 Adet",
+          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
+        },
+        "carrefour": {
+          "price": 75,
+          "label": "CarrefourSA",
+          "title": "Gillette Permatik Banyo Tıraş Bıçağı 5 Adet",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30099229.png"
+        },
+        "bim": {
+          "price": 110,
+          "label": "BİM",
+          "title": "Man's 2 Bıçaklı Tıraş Bıçağı 10 Adet",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/bimages/1400975.jpg"
+        },
+        "migros": {
+          "price": 149.95,
+          "label": "Migros",
+          "title": "Derby Samurai Klasik 3 Tıraş Bıçağı Poşet 10 Adet",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/sok/34140906.jpg"
+        }
+      },
+      "indexTime": "17.12.2026 08:21",
       "live": true
     },
     {
@@ -4534,7 +4580,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/10350260.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:40",
+      "indexTime": "17.12.2026 08:18",
       "live": true
     },
     {
@@ -4573,12 +4619,6 @@
           "title": "Mintax Sensitive Yumuşatıcı 1.44 Lt",
           "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/80908.png"
         },
-        "migros": {
-          "price": 99.95,
-          "label": "Migros",
-          "title": "Bingo Sensitive Konsantre Yumuşatıcı 960 Ml",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101/22002572.jpg"
-        },
         "carrefour": {
           "price": 100,
           "label": "CarrefourSA",
@@ -4590,9 +4630,15 @@
           "label": "Hakmar",
           "title": "Sır Yumuşatıcı 3 Lt",
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
+        },
+        "migros": {
+          "price": 136.95,
+          "label": "Migros",
+          "title": "Migros Lavanta Yumuşatıcı 3 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/30570088.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -4644,7 +4690,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/34300032.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:40",
+      "indexTime": "17.12.2026 08:18",
       "live": true
     },
     {
@@ -4696,7 +4742,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -4730,7 +4776,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000764.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -4762,55 +4808,9 @@
           "label": "ŞOK",
           "title": "Anadolu Mutfağı Kuru Fasulye 1 Kg",
           "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/67095.png"
-        },
-        "migros": {
-          "price": 89.95,
-          "label": "Migros",
-          "title": "Migros Dermason Kuru Fasulye 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/1020001.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:50",
-      "live": true
-    },
-    {
-      "id": "cocacola-1l",
-      "name": "Coca-Cola (1 L)",
-      "sampleTitle": "Coca-Cola Zero Sugar Pet 1 Lt",
-      "category": "icecek-atistirmalik",
-      "isGrocery": true,
-      "price": 70,
-      "cheapestMarket": "ŞOK",
-      "cheapestMarketKey": "sok",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30013800.png",
-      "fallbackImage": "https://images.unsplash.com/photo-1548839140-29a749e1cf4d?auto=format&fit=crop&w=420&h=340&q=80",
-      "marketPrices": {
-        "sok": {
-          "price": 70,
-          "label": "ŞOK",
-          "title": "Coca-Cola Zero Sugar Pet 1 Lt",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30013800.png"
-        },
-        "migros": {
-          "price": 71,
-          "label": "Migros",
-          "title": "Coca-Cola Zero Sugar Pet 1 Lt",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30013800.png"
-        },
-        "carrefour": {
-          "price": 71,
-          "label": "CarrefourSA",
-          "title": "Coca-Cola Zero Sugar Pet 1 Lt",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30013800.png"
-        },
-        "a101": {
-          "price": 85,
-          "label": "A101",
-          "title": "Coca-Cola Kola 1.75 Lt",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101/13001076.jpg"
-        }
-      },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -4832,7 +4832,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/127705.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -4890,7 +4890,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -4948,7 +4948,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/102023.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -5000,7 +5000,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1562376552-0d160a2f238d?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:25",
       "live": true
     },
     {
@@ -5040,7 +5040,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/bim/1402169.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -5092,7 +5092,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/16001380.png"
         }
       },
-      "indexTime": "16.12.2026 11:43",
+      "indexTime": "17.12.2026 08:20",
       "live": true
     },
     {
@@ -5120,10 +5120,10 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30064212.png"
         },
         "migros": {
-          "price": 99.95,
+          "price": 109.95,
           "label": "Migros",
-          "title": "Gedik İri Piliç 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/13000257.jpg"
+          "title": "Uzman Kasap Poşetli Bütün Piliç 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/13025476.jpg"
         },
         "a101": {
           "price": 119.5,
@@ -5150,7 +5150,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmar/1001533.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:23",
       "live": true
     },
     {
@@ -5208,7 +5208,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30305121.png"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:22",
       "live": true
     },
     {
@@ -5235,12 +5235,6 @@
           "title": "Yerli Muz 1 Kg",
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000804.png"
         },
-        "a101": {
-          "price": 89.5,
-          "label": "A101",
-          "title": "Yerli Muz 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000804.png"
-        },
         "migros": {
           "price": 99,
           "label": "Migros",
@@ -5248,7 +5242,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000804.png"
         },
         "sok": {
-          "price": 99,
+          "price": 104,
           "label": "ŞOK",
           "title": "Yerli Muz 1 Kg",
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000804.png"
@@ -5260,7 +5254,47 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000804.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:27",
+      "live": true
+    },
+    {
+      "id": "patlican",
+      "name": "Kemer Patlıcan (1 kg)",
+      "sampleTitle": "Bostan Patlıcan 1 Kg",
+      "category": "meyve-sebze",
+      "isGrocery": true,
+      "price": 79.9,
+      "cheapestMarket": "ŞOK",
+      "cheapestMarketKey": "sok",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/migros/28309026.jpg",
+      "fallbackImage": "https://images.unsplash.com/photo-1615484477778-ca3b77940c25?auto=format&fit=crop&w=420&h=340&q=80",
+      "marketPrices": {
+        "sok": {
+          "price": 79.9,
+          "label": "ŞOK",
+          "title": "Bostan Patlıcan 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/28309026.jpg"
+        },
+        "hakmar": {
+          "price": 99.95,
+          "label": "Hakmar",
+          "title": "Kuru Patlıcan Dizi 25 Adet",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/images/1020270.jpg"
+        },
+        "tarim_kredi": {
+          "price": 119,
+          "label": "Tarım Kredi",
+          "title": "Patlıcan 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000772.png"
+        },
+        "carrefour": {
+          "price": 119.9,
+          "label": "CarrefourSA",
+          "title": "Bostan Patlıcan 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/28309026.jpg"
+        }
+      },
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -5306,7 +5340,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -5358,7 +5392,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/500259.png"
         }
       },
-      "indexTime": "16.12.2026 11:44",
+      "indexTime": "17.12.2026 08:21",
       "live": true
     },
     {
@@ -5410,7 +5444,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmar/1004072.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:44",
+      "indexTime": "17.12.2026 08:22",
       "live": true
     },
     {
@@ -5430,6 +5464,12 @@
           "label": "A101",
           "title": "Şokoley Kakaolu Fındık Kreması 500 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/16001689.png"
+        },
+        "tarim_kredi": {
+          "price": 114.9,
+          "label": "Tarım Kredi",
+          "title": "Tarım Kredi Kakaolu Fındık Kreması %13 400 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/101178.jpg"
         },
         "bim": {
           "price": 119,
@@ -5462,7 +5502,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1017783.png"
         }
       },
-      "indexTime": "16.12.2026 11:45",
+      "indexTime": "17.12.2026 08:22",
       "live": true
     },
     {
@@ -5520,7 +5560,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30075761.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -5561,7 +5601,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -5613,47 +5653,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1497034825429-c343d7c6a68f?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:49",
-      "live": true
-    },
-    {
-      "id": "patlican",
-      "name": "Kemer Patlıcan (1 kg)",
-      "sampleTitle": "Kemer Patlıcan 1 Kg",
-      "category": "meyve-sebze",
-      "isGrocery": true,
-      "price": 95,
-      "cheapestMarket": "ŞOK",
-      "cheapestMarketKey": "sok",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30013949.jpg",
-      "fallbackImage": "https://images.unsplash.com/photo-1615484477778-ca3b77940c25?auto=format&fit=crop&w=420&h=340&q=80",
-      "marketPrices": {
-        "sok": {
-          "price": 95,
-          "label": "ŞOK",
-          "title": "Kemer Patlıcan 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30013949.jpg"
-        },
-        "hakmar": {
-          "price": 99.95,
-          "label": "Hakmar",
-          "title": "Kuru Patlıcan Dizi 25 Adet",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/images/1020270.jpg"
-        },
-        "tarim_kredi": {
-          "price": 119,
-          "label": "Tarım Kredi",
-          "title": "Patlıcan 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/20000772.png"
-        },
-        "carrefour": {
-          "price": 119.9,
-          "label": "CarrefourSA",
-          "title": "Bostan Patlıcan 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/28309026.jpg"
-        }
-      },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -5662,12 +5662,18 @@
       "sampleTitle": "Sütaş Yoğurt 1 Kg",
       "category": "sut-kahvaltilik",
       "isGrocery": true,
-      "price": 95,
-      "cheapestMarket": "Hakmar",
-      "cheapestMarketKey": "hakmar",
+      "price": 94.95,
+      "cheapestMarket": "CarrefourSA",
+      "cheapestMarketKey": "carrefour",
       "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/12500380.png",
       "fallbackImage": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=420&h=340&q=80",
       "marketPrices": {
+        "carrefour": {
+          "price": 94.95,
+          "label": "CarrefourSA",
+          "title": "Sütaş Yoğurt 1 Kg",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/12500380.png"
+        },
         "hakmar": {
           "price": 95,
           "label": "Hakmar",
@@ -5691,15 +5697,67 @@
           "label": "Migros",
           "title": "Sütaş Yoğurt 1 Kg",
           "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/12500380.png"
-        },
-        "carrefour": {
-          "price": 112.95,
-          "label": "CarrefourSA",
-          "title": "Sütaş Yoğurt 1 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/12500380.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:25",
+      "live": true
+    },
+    {
+      "id": "suzme-peynir",
+      "name": "Süzme Peynir (500 g)",
+      "sampleTitle": "Yörüksüt Kase Süzme Peynir 500 Gr",
+      "category": "sut-kahvaltilik",
+      "isGrocery": true,
+      "price": 94.95,
+      "cheapestMarket": "CarrefourSA",
+      "cheapestMarketKey": "carrefour",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30149081.png",
+      "fallbackImage": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=420&h=340&q=80",
+      "marketPrices": {
+        "carrefour": {
+          "price": 94.95,
+          "label": "CarrefourSA",
+          "title": "Yörüksüt Kase Süzme Peynir 500 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30149081.png"
+        },
+        "hakmar": {
+          "price": 125,
+          "label": "Hakmar",
+          "title": "Göynük Süzme Peynir 500 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/hakmar/1013339.jpg"
+        },
+        "bim": {
+          "price": 125,
+          "label": "BİM",
+          "title": "Dost Form Beyaz Süzme Peynir 500 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/201123.png"
+        },
+        "tarim_kredi": {
+          "price": 145,
+          "label": "Tarım Kredi",
+          "title": "Sütaş Süzme Peynir 500 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30083024.png"
+        },
+        "a101": {
+          "price": 149.5,
+          "label": "A101",
+          "title": "Bahçıvan Süzme Peynir 500 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/bahimages/bahcivan_süzme_500.png"
+        },
+        "sok": {
+          "price": 175,
+          "label": "ŞOK",
+          "title": "İçim Süzme Peynir 500 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/10017285.jpg"
+        },
+        "migros": {
+          "price": 184.9,
+          "label": "Migros",
+          "title": "İçim Süzme Peynir 500 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/10017285.jpg"
+        }
+      },
+      "indexTime": "17.12.2026 08:25",
       "live": true
     },
     {
@@ -5758,7 +5816,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/8011600.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -5780,7 +5838,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/101381.png"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -5820,7 +5878,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:48",
+      "indexTime": "17.12.2026 08:25",
       "live": true
     },
     {
@@ -5878,7 +5936,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/images/1013746.png"
         }
       },
-      "indexTime": "16.12.2026 11:43",
+      "indexTime": "17.12.2026 08:20",
       "live": true
     },
     {
@@ -5918,7 +5976,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -5964,12 +6022,6 @@
           "title": "Peynes Yarım Yağlı Süzme Beyaz Peynir 500 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/12002920.png"
         },
-        "carrefour": {
-          "price": 129.95,
-          "label": "CarrefourSA",
-          "title": "Carrefour Tam Yağlı Taze Beyaz Peynir 500 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30384476.png"
-        },
         "migros": {
           "price": 136.95,
           "label": "Migros",
@@ -5982,6 +6034,12 @@
           "title": "Tarım Kredi Tam Yağlı Taze Beyaz Peynir 500 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/106827.jpg"
         },
+        "carrefour": {
+          "price": 142.95,
+          "label": "CarrefourSA",
+          "title": "Carrefour Tam Yağlı Taze Beyaz Peynir 500 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30384476.png"
+        },
         "hakmar": {
           "price": 215,
           "label": "Hakmar",
@@ -5989,65 +6047,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30079227.png"
         }
       },
-      "indexTime": "16.12.2026 11:40",
-      "live": true
-    },
-    {
-      "id": "suzme-peynir",
-      "name": "Süzme Peynir (500 g)",
-      "sampleTitle": "Yörüksüt Kase Süzme Peynir 500 Gr",
-      "category": "sut-kahvaltilik",
-      "isGrocery": true,
-      "price": 114.95,
-      "cheapestMarket": "CarrefourSA",
-      "cheapestMarketKey": "carrefour",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30149081.png",
-      "fallbackImage": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=420&h=340&q=80",
-      "marketPrices": {
-        "carrefour": {
-          "price": 114.95,
-          "label": "CarrefourSA",
-          "title": "Yörüksüt Kase Süzme Peynir 500 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30149081.png"
-        },
-        "hakmar": {
-          "price": 125,
-          "label": "Hakmar",
-          "title": "Göynük Süzme Peynir 500 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/hakmar/1013339.jpg"
-        },
-        "bim": {
-          "price": 125,
-          "label": "BİM",
-          "title": "Dost Form Beyaz Süzme Peynir 500 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/201123.png"
-        },
-        "tarim_kredi": {
-          "price": 145,
-          "label": "Tarım Kredi",
-          "title": "Sütaş Süzme Peynir 500 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30083024.png"
-        },
-        "a101": {
-          "price": 149.5,
-          "label": "A101",
-          "title": "Bahçıvan Süzme Peynir 500 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/bahimages/bahcivan_süzme_500.png"
-        },
-        "sok": {
-          "price": 175,
-          "label": "ŞOK",
-          "title": "İçim Süzme Peynir 500 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/10017285.jpg"
-        },
-        "migros": {
-          "price": 184.9,
-          "label": "Migros",
-          "title": "İçim Süzme Peynir 500 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/10017285.jpg"
-        }
-      },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:17",
       "live": true
     },
     {
@@ -6081,7 +6081,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migros/12501126.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -6128,7 +6128,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/123610.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:43",
+      "indexTime": "17.12.2026 08:20",
       "live": true
     },
     {
@@ -6186,7 +6186,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/4111082.png"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -6257,7 +6257,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:43",
+      "indexTime": "17.12.2026 08:19",
       "live": true
     },
     {
@@ -6298,7 +6298,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1488477181946-6428a0291777?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -6320,7 +6320,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -6355,7 +6355,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:23",
       "live": true
     },
     {
@@ -6377,7 +6377,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/bim/101640.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -6405,65 +6405,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1604503468506-a8da13d82791?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:43",
-      "live": true
-    },
-    {
-      "id": "deterjan",
-      "name": "Çamaşır Deterjanı (4-5 kg)",
-      "sampleTitle": "ABC Sıvı Çamaşır Deterjanı Siyahlar 3 Lt",
-      "category": "temizlik-bakim",
-      "isGrocery": true,
-      "price": 149.95,
-      "cheapestMarket": "Migros",
-      "cheapestMarketKey": "migros",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/30539797.png",
-      "fallbackImage": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80",
-      "marketPrices": {
-        "migros": {
-          "price": 149.95,
-          "label": "Migros",
-          "title": "ABC Sıvı Çamaşır Deterjanı Siyahlar 3 Lt",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/30539797.png"
-        },
-        "bim": {
-          "price": 169,
-          "label": "BİM",
-          "title": "ABC Tüm Renkler Sıvı Çamaşır Deterjanı 4 Lt",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/bim/1714080.jpg"
-        },
-        "a101": {
-          "price": 179,
-          "label": "A101",
-          "title": "Tursil Siyahlar Sıvı Çamaşır Deterjanı 2.7 Lt",
-          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
-        },
-        "sok": {
-          "price": 189,
-          "label": "ŞOK",
-          "title": "Bebeland Sensitive Çamaşır Deterjanı 1.5 Lt",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/80674.png"
-        },
-        "carrefour": {
-          "price": 249.95,
-          "label": "CarrefourSA",
-          "title": "Perwoll Hızlı Yıkama Sıvı Çamaşır Deterjanı 2 Lt",
-          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
-        },
-        "tarim_kredi": {
-          "price": 305,
-          "label": "Tarım Kredi",
-          "title": "Elit Matik Renkliler Toz Çamaşır Deterjanı 8 Kg",
-          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
-        },
-        "hakmar": {
-          "price": 324,
-          "label": "Hakmar",
-          "title": "Bingo Ultra Beyaz Toz Çamaşır Deterjanı 4 Kg",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30427905.png"
-        }
-      },
-      "indexTime": "16.12.2026 11:43",
+      "indexTime": "17.12.2026 08:20",
       "live": true
     },
     {
@@ -6509,13 +6451,13 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/30000893.jpg"
         },
         "migros": {
-          "price": 289.95,
+          "price": 299.95,
           "label": "Migros",
-          "title": "Jacobs Monarch Filtre Kahve 250 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30002328.png"
+          "title": "Jacobs Selection Filtre Kahve 250 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30267128.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:51",
+      "indexTime": "17.12.2026 08:27",
       "live": true
     },
     {
@@ -6532,32 +6474,19 @@
       "live": false
     },
     {
-      "id": "kafe-latte",
-      "name": "Kafede Iced Latte",
-      "category": "kafe-sosyal",
-      "isGrocery": false,
-      "price": 175,
-      "cheapestMarket": "Kafe",
-      "cheapestMarketKey": "sabit",
-      "imageUrl": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=420&h=340&q=80",
-      "fallbackImage": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=420&h=340&q=80",
-      "marketPrices": {},
-      "live": false
-    },
-    {
       "id": "tuvalet-kagidi",
       "name": "Tuvalet Kağıdı (32’li)",
       "sampleTitle": "Carrefour Çift Katlı Tuvalet Kağıdı 32 Adet",
       "category": "temizlik-bakim",
       "isGrocery": true,
-      "price": 180,
+      "price": 165,
       "cheapestMarket": "CarrefourSA",
       "cheapestMarketKey": "carrefour",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/a101/23001640.jpg",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30456713.png",
       "fallbackImage": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80",
       "marketPrices": {
         "carrefour": {
-          "price": 180,
+          "price": 165,
           "label": "CarrefourSA",
           "title": "Carrefour Çift Katlı Tuvalet Kağıdı 32 Adet",
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
@@ -6581,8 +6510,79 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101/23001640.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:50",
+      "indexTime": "17.12.2026 08:26",
       "live": true
+    },
+    {
+      "id": "deterjan",
+      "name": "Çamaşır Deterjanı (4-5 kg)",
+      "sampleTitle": "ABC Tüm Renkler Sıvı Çamaşır Deterjanı 4 Lt",
+      "category": "temizlik-bakim",
+      "isGrocery": true,
+      "price": 169,
+      "cheapestMarket": "BİM",
+      "cheapestMarketKey": "bim",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/bim/1714080.jpg",
+      "fallbackImage": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80",
+      "marketPrices": {
+        "bim": {
+          "price": 169,
+          "label": "BİM",
+          "title": "ABC Tüm Renkler Sıvı Çamaşır Deterjanı 4 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/bim/1714080.jpg"
+        },
+        "migros": {
+          "price": 169.95,
+          "label": "Migros",
+          "title": "Perwoll Hızlı Yıkama Sıvı Çamaşır Deterjanı 2 Lt",
+          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
+        },
+        "a101": {
+          "price": 179,
+          "label": "A101",
+          "title": "Tursil Siyahlar Sıvı Çamaşır Deterjanı 2.7 Lt",
+          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
+        },
+        "sok": {
+          "price": 189,
+          "label": "ŞOK",
+          "title": "Bebeland Sensitive Çamaşır Deterjanı 1.5 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/80674.png"
+        },
+        "hakmar": {
+          "price": 199,
+          "label": "Hakmar",
+          "title": "Peros Renkliler İçin Sıvı Çamaşır Deterjanı 3 Lt",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/1708572.png"
+        },
+        "carrefour": {
+          "price": 249.95,
+          "label": "CarrefourSA",
+          "title": "Perwoll Hızlı Yıkama Sıvı Çamaşır Deterjanı 2 Lt",
+          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
+        },
+        "tarim_kredi": {
+          "price": 299.9,
+          "label": "Tarım Kredi",
+          "title": "Omo Sık Yıkananlar Toz Çamaşır Deterjanı 7.5 Kg",
+          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
+        }
+      },
+      "indexTime": "17.12.2026 08:23",
+      "live": true
+    },
+    {
+      "id": "kafe-latte",
+      "name": "Kafede Iced Latte",
+      "category": "kafe-sosyal",
+      "isGrocery": false,
+      "price": 175,
+      "cheapestMarket": "Kafe",
+      "cheapestMarketKey": "sabit",
+      "imageUrl": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=420&h=340&q=80",
+      "fallbackImage": "https://images.unsplash.com/photo-1517701550927-30cf4ba1dba5?auto=format&fit=crop&w=420&h=340&q=80",
+      "marketPrices": {},
+      "live": false
     },
     {
       "id": "nutella",
@@ -6615,7 +6615,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmarimages/1000624.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:25",
       "live": true
     },
     {
@@ -6701,7 +6701,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30297941.png"
         }
       },
-      "indexTime": "16.12.2026 11:45",
+      "indexTime": "17.12.2026 08:22",
       "live": true
     },
     {
@@ -6747,20 +6747,20 @@
           "title": "Baby Turco Doğadan Ultra Maxi Bebek Bezi 104 Adet",
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30419720.png"
         },
+        "carrefour": {
+          "price": 349.95,
+          "label": "CarrefourSA",
+          "title": "Molfix Bebek Bezi Mini 80 Adet",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migros/31101455.jpg"
+        },
         "a101": {
           "price": 429,
           "label": "A101",
           "title": "Sleepy Natural Double Soft Ultra Junior Bebek Bezi 78 Adet",
           "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
-        },
-        "carrefour": {
-          "price": 439.95,
-          "label": "CarrefourSA",
-          "title": "Baby Turco Doğa Kanal Avantaj Maxi Bebek Bezi 100 Adet",
-          "imageUrl": "https://images.unsplash.com/photo-1522708323590-d24dbb6b0267?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:23",
       "live": true
     },
     {
@@ -6838,7 +6838,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/93329.png"
         }
       },
-      "indexTime": "16.12.2026 11:49",
+      "indexTime": "17.12.2026 08:26",
       "live": true
     },
     {
@@ -6896,7 +6896,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/hakmar/1031134.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:23",
       "live": true
     },
     {
@@ -6930,7 +6930,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=420&h=340&q=80"
         },
         "carrefour": {
-          "price": 324.95,
+          "price": 339.9,
           "label": "CarrefourSA",
           "title": "Carrefour Tereyağı 500 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefourimages/30378505.png"
@@ -6942,7 +6942,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1589985270826-4b7bb135bc9d?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -6977,7 +6977,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarimkrediimages/113723.png"
         },
         "a101": {
-          "price": 287,
+          "price": 279,
           "label": "A101",
           "title": "Kombinet Dana Kıyma 400 Gr",
           "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/11002424.png"
@@ -7013,7 +7013,7 @@
           "imageUrl": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=420&h=340&q=80"
         }
       },
-      "indexTime": "16.12.2026 11:47",
+      "indexTime": "17.12.2026 08:24",
       "live": true
     },
     {
@@ -7095,6 +7095,52 @@
       "live": false
     },
     {
+      "id": "dana-kusbasi",
+      "name": "Dana Kuşbaşı (500 g)",
+      "sampleTitle": "Kombinet Dana Kuşbaşı 400 Gr",
+      "category": "et-tavuk",
+      "isGrocery": true,
+      "price": 299,
+      "cheapestMarket": "A101",
+      "cheapestMarketKey": "a101",
+      "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/11002437.png",
+      "fallbackImage": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=420&h=340&q=80",
+      "marketPrices": {
+        "a101": {
+          "price": 299,
+          "label": "A101",
+          "title": "Kombinet Dana Kuşbaşı 400 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/11002437.png"
+        },
+        "migros": {
+          "price": 325,
+          "label": "Migros",
+          "title": "Uzman Kasap Dana Kuşbaşı 300 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/25030280.png"
+        },
+        "bim": {
+          "price": 350,
+          "label": "BİM",
+          "title": "Emin Dana Kuşbaşı Et 400 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/101281.png"
+        },
+        "tarim_kredi": {
+          "price": 350,
+          "label": "Tarım Kredi",
+          "title": "Dana Kuşbaşı MAP Tabak 400 Gr",
+          "imageUrl": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=420&h=340&q=80"
+        },
+        "sok": {
+          "price": 399,
+          "label": "ŞOK",
+          "title": "Lezzetlim Dana Kuşbaşı 400 Gr",
+          "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/80972.png"
+        }
+      },
+      "indexTime": "17.12.2026 08:21",
+      "live": true
+    },
+    {
       "id": "semsiye",
       "name": "Şemsiye / Yağmurluk",
       "category": "teknoloji-giyim",
@@ -7106,52 +7152,6 @@
       "fallbackImage": "https://images.unsplash.com/photo-1534274988757-a28bf1a57c17?auto=format&fit=crop&w=420&h=340&q=80",
       "marketPrices": {},
       "live": false
-    },
-    {
-      "id": "dana-kusbasi",
-      "name": "Dana Kuşbaşı (500 g)",
-      "sampleTitle": "Uzman Kasap Dana Kuşbaşı 300 Gr",
-      "category": "et-tavuk",
-      "isGrocery": true,
-      "price": 325,
-      "cheapestMarket": "Migros",
-      "cheapestMarketKey": "migros",
-      "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/25030280.png",
-      "fallbackImage": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=420&h=340&q=80",
-      "marketPrices": {
-        "migros": {
-          "price": 325,
-          "label": "Migros",
-          "title": "Uzman Kasap Dana Kuşbaşı 300 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/migrosimages/25030280.png"
-        },
-        "tarim_kredi": {
-          "price": 350,
-          "label": "Tarım Kredi",
-          "title": "Dana Kuşbaşı MAP Tabak 400 Gr",
-          "imageUrl": "https://images.unsplash.com/photo-1607623814075-e51df1bdc82f?auto=format&fit=crop&w=420&h=340&q=80"
-        },
-        "bim": {
-          "price": 350,
-          "label": "BİM",
-          "title": "Emin Dana Kuşbaşı Et 400 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/bimimages/101281.png"
-        },
-        "a101": {
-          "price": 350,
-          "label": "A101",
-          "title": "Kombinet Dana Kuşbaşı 400 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/a101images/11002437.png"
-        },
-        "sok": {
-          "price": 399,
-          "label": "ŞOK",
-          "title": "Lezzetlim Dana Kuşbaşı 400 Gr",
-          "imageUrl": "https://cdn.marketfiyati.org.tr/sokimages/80972.png"
-        }
-      },
-      "indexTime": "16.12.2026 11:43",
-      "live": true
     },
     {
       "id": "sarj-kablosu",
@@ -7191,7 +7191,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/carrefour/30037044.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:48",
+      "indexTime": "17.12.2026 08:25",
       "live": true
     },
     {
@@ -7283,7 +7283,7 @@
           "imageUrl": "https://cdn.marketfiyati.org.tr/tarim_kredi/102995.jpg"
         }
       },
-      "indexTime": "16.12.2026 11:46",
+      "indexTime": "17.12.2026 08:21",
       "live": true
     },
     {
